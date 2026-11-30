@@ -4,75 +4,167 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rajesh Pushparaj</title>
-<meta name="description" content="Robotics Engineer &mdash; Perception.">
+<meta name="description" content="Rajesh Pushparaj — Robotics Engineer, Perception. Sensor fusion and perception for autonomous systems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="banner">
-  <img src="assets/banner.png" alt="A perception-equipped robot on a hillside trail at sunset, with an overlay showing camera, LiDAR, radar and semantic sensor fusion">
-</div>
+<nav class="topnav" aria-label="Primary">
+  <div class="container topnav-inner">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#publications">Publications</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
 
-<div class="container-home">
-
-  <section class="intro">
-    <div class="intro-left">
-      <div class="portrait-frame">
-        <img src="assets/portrait.jpg" alt="Portrait of Rajesh Pushparaj">
-      </div>
-      <p class="contact-mini">
-        <!-- Replace with your preferred public contact address -->
-        <a href="mailto:rajeshpushparaj01@gmail.com">rajesh-pushparaj</a><br>
-        <a href="https://github.com/Rajesh-Pushparaj">GitHub</a> &middot; <a href="https://scholar.google.com/">Scholar</a><br>
-        <a href="https://de.linkedin.com/in/rajesh-pushparaj">LinkedIn</a>
-      </p>
-    </div>
-
-    <div class="intro-right">
-      <nav class="nav nav--home" aria-label="Primary">
-        <a href="index.html" class="current">Home</a>
-        <a href="projects.html">Projects</a>
-        <a href="publications.html">Publications</a>
-        <a href="index.html#contact">Contact</a>
-      </nav>
-
+<header id="about" class="banner anchor">
+  <div class="container banner-inner">
+    <img class="profile-image" src="assets/portrait.jpg" alt="Portrait of Rajesh Pushparaj">
+    <div class="banner-text">
       <h1 class="name">Rajesh Pushparaj</h1>
-      <p class="role">Robotics Engineer &mdash; Perception<br>Ant Robotics GmbH, Hamburg, Germany</p>
+      <p class="role">Robotics Engineer &middot; Perception &middot; Ant Robotics GmbH, Hamburg</p>
 
-      <div class="letter">
-        <p class="lede">Hello &mdash; I'm glad you found your way here.</p>
-        <p>I work on how autonomous systems perceive the world around them: <a href="publications.html">a handful of questions</a> about fusing noisy sensor data into decisions a robot or vehicle can be trusted to make. My Master's research on high-level object fusion for self-driving cars, done at TU Dortmund's Institute of Control Theory and Systems Engineering, turned into a paper I still enjoy explaining to people outside the field.</p>
-        <p>These days I'm a Robotics Engineer focused on perception at Ant Robotics, building the sensing and fusion pipelines that let our robots understand their surroundings.</p>
-        <p>I also build small open-source tools when the software I need doesn't exist, and I write for people outside the field whenever I can manage it. If any of that overlaps with what you're doing, I'd like to hear from you.</p>
+      <div class="web-profiles">
+        <a href="mailto:rajeshpushparaj01@gmail.com" class="link-icon" aria-label="Email"><i class="bi bi-envelope"></i></a>
+        <a href="https://github.com/Rajesh-Pushparaj" class="link-icon" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://de.linkedin.com/in/rajesh-pushparaj" class="link-icon" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      </div>
+
+      <div class="profile-buttons">
+        <a href="https://scholar.google.com/" class="profile-button"><i class="ai ai-google-scholar"></i>Scholar</a>
+        <a href="https://github.com/Rajesh-Pushparaj" class="profile-button"><i class="bi bi-code-slash"></i>Code</a>
+      </div>
+
+      <p>I work on how autonomous systems perceive the world around them: fusing noisy sensor data into decisions a robot or vehicle can be trusted to make. My Master's research on high-level object fusion for self-driving cars, done at TU Dortmund's <a href="https://rst.etit.tu-dortmund.de/">Institute of Control Theory and Systems Engineering</a>, turned into <a href="#publications">a paper at IEEE IV 2025</a>.</p>
+      <p class="last">These days I'm a Robotics Engineer focused on perception at Ant Robotics, building the sensing and fusion pipelines that let our robots understand their surroundings. I also build small open-source tools when the software I need doesn't exist.</p>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="news">
+    <div class="news-year">Currently</div>
+    <p><strong><a href="#monocular-gridmap">Monocular-Gridmap</a></strong> &mdash; estimating elevation maps from monocular images. 2026&ndash;present.</p>
+  </section>
+
+  <section id="experience" class="section anchor">
+    <h1>Experience</h1>
+
+    <div class="experience">
+      <div class="experience-logo" aria-hidden="true"><i class="bi bi-robot"></i></div>
+      <div>
+        <div class="experience-org"><span class="experience-orgname">Ant Robotics GmbH</span> <span class="experience-orgunit">Hamburg, Germany | Perception</span></div>
+        <div>Robotics Engineer. Sensing and fusion pipelines that let our robots understand their surroundings.</div>
+      </div>
+    </div>
+
+    <div class="experience">
+      <div class="experience-logo" aria-hidden="true"><i class="bi bi-mortarboard"></i></div>
+      <div>
+        <div class="experience-org"><span class="experience-orgname">TU Dortmund University</span> <span class="experience-orgunit">Institute of Control Theory and Systems Engineering</span></div>
+        <div>Master's thesis on transformer-based camera&ndash;radar object fusion for automated driving (Dec 2023).</div>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <h2 class="section-label">Currently</h2>
-    <dl class="currently">
-      <div class="currently-item">
-        <dt><a href="projects.html">Monocular-Gridmap</a></dt>
-        <dd>Estimating elevation maps from monocular images. 2026&ndash;present.</dd>
+  <section id="publications" class="section anchor">
+    <h1>Publications</h1>
+
+    <div class="publication">
+      <div class="teaser">
+        <img class="teaser-media" src="assets/thesis/architecture.svg" alt="Fusion architecture: sensor object lists pass through a positional encoder and attention encoder, then a fusion decoder with learnable queries predicts boxes and classes">
       </div>
-    </dl>
+      <div class="citation">
+        <div class="citation-title">HiLO: High-Level Object Fusion for Autonomous Driving using Transformers</div>
+        <div class="citation-authors">Timo Osterburg, Franz Albers, Christopher Diehl, <span class="me">Rajesh Pushparaj</span>, Torsten Bertram</div>
+        <div class="citation-venue">IEEE Intelligent Vehicles Symposium (IV), 2025.</div>
+        <div class="citation-links">
+          <a href="https://arxiv.org/abs/2506.02554"><i class="ai ai-arxiv"></i>arXiv</a>
+          <a href="https://github.com/rst-tu-dortmund/HiLO"><i class="bi bi-github"></i>Code</a>
+          <a href="#thesis"><i class="bi bi-journal-text"></i>Related thesis</a>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <footer id="contact" class="contact-footer">
+  <section id="projects" class="section anchor">
+    <h1>Projects</h1>
+
+    <article id="thesis" class="project anchor">
+      <h2 class="project-kicker">Master's thesis &middot; TU Dortmund &middot; Dec 2023</h2>
+      <h3 class="project-title">Transformer-Based Camera&ndash;Radar Object Fusion for Automated Driving</h3>
+      <p>A DETR-style transformer takes the object lists from <strong>one front camera and four corner radars</strong> and outputs one fused set of objects. It is trained end-to-end against lidar ground truth, with no hand-tuned association, gating or NMS. Every sensor detection becomes a token, learned fusion queries attend to them, and Hungarian matching against the ground truth drives training.</p>
+
+      <div class="stats">
+        <div class="stat"><span class="stat-value">70.5</span><span class="stat-label">mAP@0.5, vs 23.2 for the classical Kalman-filter baseline</span></div>
+        <div class="stat"><span class="stat-value">3.7&rarr;79.3</span><span class="stat-label">Truck AP@0.5, baseline &rarr; transformer</span></div>
+        <div class="stat"><span class="stat-value">1.07&nbsp;m</span><span class="stat-label">80th-percentile longitudinal error, &lt;&nbsp;0.7&nbsp;m lateral</span></div>
+        <div class="stat"><span class="stat-value">677k</span><span class="stat-label">frames from 175 real highway scenes (KISSaF)</span></div>
+      </div>
+
+      <figure class="figure">
+        <img src="assets/thesis/baseline_vs_transformer.svg" alt="Bird's-eye view of one highway frame: the classical baseline produces phantom, displaced and missed objects, while both transformer models recover the car and the truck">
+        <figcaption>One real highway frame (car beside the ego vehicle, truck ahead), bird's-eye view. The classical baseline produces phantom, displaced and missed objects; both transformer variants recover the car and the truck.</figcaption>
+      </figure>
+
+      <div class="table-wrap">
+        <table class="results">
+          <caption>AP on ~4,000 held-out highway frames (11-point interpolated).</caption>
+          <thead>
+            <tr><th rowspan="2">Class</th><th colspan="3">AP@0.5</th><th colspan="3">AP@0.7</th></tr>
+            <tr><th>Classical</th><th>Shared-MLP</th><th>Attention</th><th>Classical</th><th>Shared-MLP</th><th>Attention</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Car</td><td>42.7</td><td>61.5</td><td class="best">61.7</td><td>35.7</td><td>59.7</td><td class="best">60.0</td></tr>
+            <tr><td>Truck</td><td>3.7</td><td>77.4</td><td class="best">79.3</td><td>0.1</td><td>58.2</td><td class="best">60.3</td></tr>
+            <tr class="total"><td>mAP</td><td>23.2</td><td>69.5</td><td class="best">70.5</td><td>17.9</td><td>59.0</td><td class="best">60.1</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <details class="more">
+        <summary>Why positional encoding matters</summary>
+        <figure class="figure">
+          <img src="assets/thesis/ablation.svg" alt="Without positional encoding, fused objects appear between nearby detections; with it, each fused object lands on its detection">
+          <figcaption>Sinusoidal encoding of (x,&nbsp;y) keeps nearby detections apart. Without it, the model merges close objects into one.</figcaption>
+        </figure>
+      </details>
+
+      <div class="citation-links">
+        <a href="https://github.com/Rajesh-Pushparaj/object-fusion-master-thesis"><i class="bi bi-github"></i>Code</a>
+        <a href="#publications"><i class="bi bi-file-earmark-text"></i>HiLO paper</a>
+      </div>
+    </article>
+
+    <article id="monocular-gridmap" class="project anchor">
+      <h2 class="project-kicker">2026&ndash;present &middot; In progress</h2>
+      <h3 class="project-title">Monocular-Gridmap</h3>
+      <p>Estimating elevation maps from monocular images.</p>
+    </article>
+  </section>
+
+</main>
+
+<footer id="contact" class="site-footer anchor">
+  <div class="container footer-inner">
     <div>
       <h2>Contact</h2>
-      <!-- Replace with your preferred public contact address -->
-      <p><a href="mailto:rajeshpushparaj01@gmail.com">rajesh-pushparaj</a><br>Hamburg, Germany</p>
+      <p><a href="mailto:rajeshpushparaj01@gmail.com">rajeshpushparaj01@gmail.com</a><br>Hamburg, Germany</p>
     </div>
     <div>
       <h2>Elsewhere</h2>
-      <p><a href="https://github.com/Rajesh-Pushparaj">GitHub</a><br><a href="https://scholar.google.com/">Google Scholar</a><br><a href="https://de.linkedin.com/in/rajesh-pushparaj">LinkedIn</a></p>
+      <p><a href="https://github.com/Rajesh-Pushparaj">GitHub</a> &middot; <a href="https://scholar.google.com/">Google Scholar</a> &middot; <a href="https://de.linkedin.com/in/rajesh-pushparaj">LinkedIn</a></p>
     </div>
-  </footer>
+  </div>
+</footer>
 
-</div>
 </body>
 </html>
